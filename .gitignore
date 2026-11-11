@@ -1,0 +1,5 @@
+data/*.zip
+data/*.part
+.ipynb_checkpoints/
+*.ji
+results/*.part

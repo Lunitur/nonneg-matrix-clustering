@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1800" viewBox="0 0 1200 1800" role="img" aria-labelledby="title description">
+<title id="title">NMF: kako pronaći teme u novinskim člancima?</title>
+<desc id="description">Projekt u Juliji i Jupyteru na 2225 BBC članaka. Uspoređuju se MU, HALS i k-means kroz 120 pokusa. Za pet tema prosječni ARI iznosi 0,831, 0,765 i 0,605. MU je u ovom pokusu stabilniji, a HALS brže završava. Pogreška rekonstrukcije sama ne određuje kvalitetu grupiranja.</desc>
+<rect x="0" y="0" width="1200" height="1800" rx="0" fill="#f5f3ed" />
+<g font-family="DejaVu Sans, sans-serif">
+<rect x="70" y="48" width="42" height="5" rx="2" fill="#177b72" />
+<text x="128" y="58" font-size="17" fill="#5c6f72" font-weight="600" text-anchor="start">NUMERIČKA LINEARNA ALGEBRA · JULIA + JUPYTER</text>
+<text x="70" y="126" font-size="52" fill="#20363b" font-weight="700" text-anchor="start">Kako pronaći teme</text>
+<text x="70" y="188" font-size="52" fill="#20363b" font-weight="700" text-anchor="start">u novinskim člancima?</text>
+<text x="70" y="229" font-size="24" fill="#5c6f72" font-weight="400" text-anchor="start">Nenegativna matrična faktorizacija na BBC vijestima</text>
+<rect x="70" y="267" width="250" height="112" rx="14" fill="#ffffff" />
+<text x="92" y="315" font-size="37" fill="#177b72" font-weight="700" text-anchor="start">2 225</text>
+<text x="92" y="350" font-size="21" fill="#5c6f72" font-weight="400" text-anchor="start">članaka</text>
+<rect x="340" y="267" width="250" height="112" rx="14" fill="#ffffff" />
+<text x="362" y="315" font-size="37" fill="#177b72" font-weight="700" text-anchor="start">9 635</text>
+<text x="362" y="350" font-size="21" fill="#5c6f72" font-weight="400" text-anchor="start">termina</text>
+<rect x="610" y="267" width="250" height="112" rx="14" fill="#ffffff" />
+<text x="632" y="315" font-size="37" fill="#177b72" font-weight="700" text-anchor="start">5</text>
+<text x="632" y="350" font-size="21" fill="#5c6f72" font-weight="400" text-anchor="start">kategorija</text>
+<rect x="880" y="267" width="250" height="112" rx="14" fill="#ffffff" />
+<text x="902" y="315" font-size="37" fill="#177b72" font-weight="700" text-anchor="start">120</text>
+<text x="902" y="350" font-size="21" fill="#5c6f72" font-weight="400" text-anchor="start">pokusa</text>
+<text x="70" y="431" font-size="21" fill="#177b72" font-weight="700" text-anchor="start">01</text>
+<text x="122" y="431" font-size="30" fill="#20363b" font-weight="700" text-anchor="start">Članak kao kombinacija tema</text>
+<text x="70" y="467" font-size="22" fill="#5c6f72" font-weight="400" text-anchor="start">Učenje koristi riječi, a oznake kategorija služe za provjeru.</text>
+<rect x="70" y="492" width="1060" height="228" rx="16" fill="#ffffff" />
+<text x="100" y="531" font-size="30" fill="#20363b" font-weight="700" text-anchor="start">A</text>
+<text x="137" y="530" font-size="21" fill="#5c6f72" font-weight="400" text-anchor="start">riječi u člancima</text>
+<rect x="102" y="548" width="17" height="17" rx="2" fill="#177b72" opacity="0.24"/><rect x="123" y="548" width="17" height="17" rx="2" fill="#177b72" opacity="0.63"/><rect x="144" y="548" width="17" height="17" rx="2" fill="#cf6946" opacity="0.24"/><rect x="165" y="548" width="17" height="17" rx="2" fill="#cf6946" opacity="0.63"/><rect x="186" y="548" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.24"/><rect x="207" y="548" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.63"/><rect x="228" y="548" width="17" height="17" rx="2" fill="#b39547" opacity="0.24"/><rect x="249" y="548" width="17" height="17" rx="2" fill="#b39547" opacity="0.63"/><rect x="270" y="548" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.24"/><rect x="291" y="548" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.63"/><rect x="102" y="569" width="17" height="17" rx="2" fill="#cf6946" opacity="0.37"/><rect x="123" y="569" width="17" height="17" rx="2" fill="#cf6946" opacity="0.76"/><rect x="144" y="569" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.37"/><rect x="165" y="569" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.76"/><rect x="186" y="569" width="17" height="17" rx="2" fill="#b39547" opacity="0.37"/><rect x="207" y="569" width="17" height="17" rx="2" fill="#b39547" opacity="0.76"/><rect x="228" y="569" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.37"/><rect x="249" y="569" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.76"/><rect x="270" y="569" width="17" height="17" rx="2" fill="#177b72" opacity="0.37"/><rect x="291" y="569" width="17" height="17" rx="2" fill="#177b72" opacity="0.76"/><rect x="102" y="590" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.50"/><rect x="123" y="590" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.89"/><rect x="144" y="590" width="17" height="17" rx="2" fill="#b39547" opacity="0.50"/><rect x="165" y="590" width="17" height="17" rx="2" fill="#b39547" opacity="0.89"/><rect x="186" y="590" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.50"/><rect x="207" y="590" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.89"/><rect x="228" y="590" width="17" height="17" rx="2" fill="#177b72" opacity="0.50"/><rect x="249" y="590" width="17" height="17" rx="2" fill="#177b72" opacity="0.89"/><rect x="270" y="590" width="17" height="17" rx="2" fill="#cf6946" opacity="0.50"/><rect x="291" y="590" width="17" height="17" rx="2" fill="#cf6946" opacity="0.89"/><rect x="102" y="611" width="17" height="17" rx="2" fill="#b39547" opacity="0.63"/><rect x="123" y="611" width="17" height="17" rx="2" fill="#b39547" opacity="0.24"/><rect x="144" y="611" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.63"/><rect x="165" y="611" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.24"/><rect x="186" y="611" width="17" height="17" rx="2" fill="#177b72" opacity="0.63"/><rect x="207" y="611" width="17" height="17" rx="2" fill="#177b72" opacity="0.24"/><rect x="228" y="611" width="17" height="17" rx="2" fill="#cf6946" opacity="0.63"/><rect x="249" y="611" width="17" height="17" rx="2" fill="#cf6946" opacity="0.24"/><rect x="270" y="611" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.63"/><rect x="291" y="611" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.24"/><rect x="102" y="632" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.76"/><rect x="123" y="632" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.37"/><rect x="144" y="632" width="17" height="17" rx="2" fill="#177b72" opacity="0.76"/><rect x="165" y="632" width="17" height="17" rx="2" fill="#177b72" opacity="0.37"/><rect x="186" y="632" width="17" height="17" rx="2" fill="#cf6946" opacity="0.76"/><rect x="207" y="632" width="17" height="17" rx="2" fill="#cf6946" opacity="0.37"/><rect x="228" y="632" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.76"/><rect x="249" y="632" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.37"/><rect x="270" y="632" width="17" height="17" rx="2" fill="#b39547" opacity="0.76"/><rect x="291" y="632" width="17" height="17" rx="2" fill="#b39547" opacity="0.37"/><rect x="102" y="653" width="17" height="17" rx="2" fill="#177b72" opacity="0.89"/><rect x="123" y="653" width="17" height="17" rx="2" fill="#177b72" opacity="0.50"/><rect x="144" y="653" width="17" height="17" rx="2" fill="#cf6946" opacity="0.89"/><rect x="165" y="653" width="17" height="17" rx="2" fill="#cf6946" opacity="0.50"/><rect x="186" y="653" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.89"/><rect x="207" y="653" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.50"/><rect x="228" y="653" width="17" height="17" rx="2" fill="#b39547" opacity="0.89"/><rect x="249" y="653" width="17" height="17" rx="2" fill="#b39547" opacity="0.50"/><rect x="270" y="653" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.89"/><rect x="291" y="653" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.50"/>
+<text x="363" y="615" font-size="48" fill="#5c6f72" font-weight="500" text-anchor="middle">≈</text>
+<text x="425" y="531" font-size="30" fill="#20363b" font-weight="700" text-anchor="start">W</text>
+<text x="475" y="530" font-size="21" fill="#5c6f72" font-weight="400" text-anchor="start">riječi u temama</text>
+<rect x="455" y="548" width="17" height="17" rx="2" fill="#177b72" opacity="0.24"/><rect x="476" y="548" width="17" height="17" rx="2" fill="#cf6946" opacity="0.63"/><rect x="497" y="548" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.24"/><rect x="518" y="548" width="17" height="17" rx="2" fill="#b39547" opacity="0.63"/><rect x="539" y="548" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.24"/><rect x="455" y="569" width="17" height="17" rx="2" fill="#177b72" opacity="0.37"/><rect x="476" y="569" width="17" height="17" rx="2" fill="#cf6946" opacity="0.76"/><rect x="497" y="569" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.37"/><rect x="518" y="569" width="17" height="17" rx="2" fill="#b39547" opacity="0.76"/><rect x="539" y="569" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.37"/><rect x="455" y="590" width="17" height="17" rx="2" fill="#177b72" opacity="0.50"/><rect x="476" y="590" width="17" height="17" rx="2" fill="#cf6946" opacity="0.89"/><rect x="497" y="590" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.50"/><rect x="518" y="590" width="17" height="17" rx="2" fill="#b39547" opacity="0.89"/><rect x="539" y="590" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.50"/><rect x="455" y="611" width="17" height="17" rx="2" fill="#177b72" opacity="0.63"/><rect x="476" y="611" width="17" height="17" rx="2" fill="#cf6946" opacity="0.24"/><rect x="497" y="611" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.63"/><rect x="518" y="611" width="17" height="17" rx="2" fill="#b39547" opacity="0.24"/><rect x="539" y="611" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.63"/><rect x="455" y="632" width="17" height="17" rx="2" fill="#177b72" opacity="0.76"/><rect x="476" y="632" width="17" height="17" rx="2" fill="#cf6946" opacity="0.37"/><rect x="497" y="632" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.76"/><rect x="518" y="632" width="17" height="17" rx="2" fill="#b39547" opacity="0.37"/><rect x="539" y="632" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.76"/><rect x="455" y="653" width="17" height="17" rx="2" fill="#177b72" opacity="0.89"/><rect x="476" y="653" width="17" height="17" rx="2" fill="#cf6946" opacity="0.50"/><rect x="497" y="653" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.89"/><rect x="518" y="653" width="17" height="17" rx="2" fill="#b39547" opacity="0.50"/><rect x="539" y="653" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.89"/>
+<text x="664" y="615" font-size="40" fill="#5c6f72" font-weight="400" text-anchor="middle">×</text>
+<text x="738" y="531" font-size="30" fill="#20363b" font-weight="700" text-anchor="start">H</text>
+<text x="780" y="530" font-size="21" fill="#5c6f72" font-weight="400" text-anchor="start">teme u člancima</text>
+<rect x="755" y="548" width="17" height="17" rx="2" fill="#177b72" opacity="0.24"/><rect x="776" y="548" width="17" height="17" rx="2" fill="#177b72" opacity="0.63"/><rect x="797" y="548" width="17" height="17" rx="2" fill="#177b72" opacity="0.24"/><rect x="818" y="548" width="17" height="17" rx="2" fill="#177b72" opacity="0.63"/><rect x="839" y="548" width="17" height="17" rx="2" fill="#177b72" opacity="0.24"/><rect x="860" y="548" width="17" height="17" rx="2" fill="#177b72" opacity="0.63"/><rect x="881" y="548" width="17" height="17" rx="2" fill="#177b72" opacity="0.24"/><rect x="902" y="548" width="17" height="17" rx="2" fill="#177b72" opacity="0.63"/><rect x="923" y="548" width="17" height="17" rx="2" fill="#177b72" opacity="0.24"/><rect x="944" y="548" width="17" height="17" rx="2" fill="#177b72" opacity="0.63"/><rect x="755" y="569" width="17" height="17" rx="2" fill="#cf6946" opacity="0.37"/><rect x="776" y="569" width="17" height="17" rx="2" fill="#cf6946" opacity="0.76"/><rect x="797" y="569" width="17" height="17" rx="2" fill="#cf6946" opacity="0.37"/><rect x="818" y="569" width="17" height="17" rx="2" fill="#cf6946" opacity="0.76"/><rect x="839" y="569" width="17" height="17" rx="2" fill="#cf6946" opacity="0.37"/><rect x="860" y="569" width="17" height="17" rx="2" fill="#cf6946" opacity="0.76"/><rect x="881" y="569" width="17" height="17" rx="2" fill="#cf6946" opacity="0.37"/><rect x="902" y="569" width="17" height="17" rx="2" fill="#cf6946" opacity="0.76"/><rect x="923" y="569" width="17" height="17" rx="2" fill="#cf6946" opacity="0.37"/><rect x="944" y="569" width="17" height="17" rx="2" fill="#cf6946" opacity="0.76"/><rect x="755" y="590" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.50"/><rect x="776" y="590" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.89"/><rect x="797" y="590" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.50"/><rect x="818" y="590" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.89"/><rect x="839" y="590" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.50"/><rect x="860" y="590" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.89"/><rect x="881" y="590" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.50"/><rect x="902" y="590" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.89"/><rect x="923" y="590" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.50"/><rect x="944" y="590" width="17" height="17" rx="2" fill="#6b84ab" opacity="0.89"/><rect x="755" y="611" width="17" height="17" rx="2" fill="#b39547" opacity="0.63"/><rect x="776" y="611" width="17" height="17" rx="2" fill="#b39547" opacity="0.24"/><rect x="797" y="611" width="17" height="17" rx="2" fill="#b39547" opacity="0.63"/><rect x="818" y="611" width="17" height="17" rx="2" fill="#b39547" opacity="0.24"/><rect x="839" y="611" width="17" height="17" rx="2" fill="#b39547" opacity="0.63"/><rect x="860" y="611" width="17" height="17" rx="2" fill="#b39547" opacity="0.24"/><rect x="881" y="611" width="17" height="17" rx="2" fill="#b39547" opacity="0.63"/><rect x="902" y="611" width="17" height="17" rx="2" fill="#b39547" opacity="0.24"/><rect x="923" y="611" width="17" height="17" rx="2" fill="#b39547" opacity="0.63"/><rect x="944" y="611" width="17" height="17" rx="2" fill="#b39547" opacity="0.24"/><rect x="755" y="632" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.76"/><rect x="776" y="632" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.37"/><rect x="797" y="632" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.76"/><rect x="818" y="632" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.37"/><rect x="839" y="632" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.76"/><rect x="860" y="632" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.37"/><rect x="881" y="632" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.76"/><rect x="902" y="632" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.37"/><rect x="923" y="632" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.76"/><rect x="944" y="632" width="17" height="17" rx="2" fill="#8a6d96" opacity="0.37"/>
+<text x="205" y="700" font-size="18" fill="#5c6f72" font-weight="400" text-anchor="middle">9 635 × 2 225</text>
+<text x="535" y="700" font-size="18" fill="#5c6f72" font-weight="400" text-anchor="middle">9 635 × 5</text>
+<text x="858" y="700" font-size="18" fill="#5c6f72" font-weight="400" text-anchor="middle">5 × 2 225</text>
+<text x="70" y="758" font-size="22" fill="#177b72" font-weight="600" text-anchor="start">TF-IDF  →  MU / HALS  →  dominantna tema članka</text>
+<text x="1128" y="758" font-size="22" fill="#5c6f72" font-weight="400" text-anchor="end">W, H ≥ 0</text>
+<text x="70" y="817" font-size="21" fill="#177b72" font-weight="700" text-anchor="start">02</text>
+<text x="122" y="817" font-size="30" fill="#20363b" font-weight="700" text-anchor="start">Usporedba za pet tema</text>
+<text x="70" y="852" font-size="21" fill="#5c6f72" font-weight="400" text-anchor="start">Deset inicijalizacija · ARI: sredina ± standardna devijacija</text>
+<rect x="70" y="877" width="1060" height="370" rx="16" fill="#ffffff" />
+<text x="255" y="911" font-size="18" fill="#5c6f72" font-weight="400" text-anchor="start">Slaganje s kategorijama (ARI)</text>
+<text x="1098" y="911" font-size="18" fill="#5c6f72" font-weight="400" text-anchor="end">Vrijeme (s)</text>
+<path d="M255,928 L255,1113" stroke="#d9e1dc" stroke-width="1"/>
+<text x="255" y="1141" font-size="17" fill="#5c6f72" font-weight="400" text-anchor="middle">0</text>
+<path d="M375.0,928 L375.0,1113" stroke="#d9e1dc" stroke-width="1"/>
+<text x="375.0" y="1141" font-size="17" fill="#5c6f72" font-weight="400" text-anchor="middle">0,25</text>
+<path d="M495.0,928 L495.0,1113" stroke="#d9e1dc" stroke-width="1"/>
+<text x="495.0" y="1141" font-size="17" fill="#5c6f72" font-weight="400" text-anchor="middle">0,5</text>
+<path d="M615.0,928 L615.0,1113" stroke="#d9e1dc" stroke-width="1"/>
+<text x="615.0" y="1141" font-size="17" fill="#5c6f72" font-weight="400" text-anchor="middle">0,75</text>
+<path d="M735,928 L735,1113" stroke="#d9e1dc" stroke-width="1"/>
+<text x="735" y="1141" font-size="17" fill="#5c6f72" font-weight="400" text-anchor="middle">1</text>
+<text x="94" y="961" font-size="25" fill="#177b72" font-weight="700" text-anchor="start">MU</text>
+<rect x="255" y="936" width="480" height="34" rx="5" fill="#edf1ee" />
+<rect x="255" y="936" width="398.90883160221136" height="34" rx="5" fill="#177b72" />
+<path d="M651.4720563418462,953 L656.3456068625767,953" stroke="#20363b" stroke-width="2"/>
+<path d="M651.4720563418462,945 L651.4720563418462,961" stroke="#20363b" stroke-width="2"/>
+<path d="M656.3456068625767,945 L656.3456068625767,961" stroke="#20363b" stroke-width="2"/>
+<circle cx="653.9088316022114" cy="953" r="4" fill="#20363b"/>
+<text x="783" y="960" font-size="21" fill="#20363b" font-weight="600" text-anchor="start">0,831 ± 0,005</text>
+<text x="1098" y="960" font-size="25" fill="#20363b" font-weight="600" text-anchor="end">0,082</text>
+<text x="94" y="1029" font-size="25" fill="#cf6946" font-weight="700" text-anchor="start">HALS</text>
+<rect x="255" y="1004" width="480" height="34" rx="5" fill="#edf1ee" />
+<rect x="255" y="1004" width="367.103027564509" height="34" rx="5" fill="#cf6946" />
+<path d="M557.2384224657604,1021 L686.9676326632575,1021" stroke="#20363b" stroke-width="2"/>
+<path d="M557.2384224657604,1013 L557.2384224657604,1029" stroke="#20363b" stroke-width="2"/>
+<path d="M686.9676326632575,1013 L686.9676326632575,1029" stroke="#20363b" stroke-width="2"/>
+<circle cx="622.1030275645089" cy="1021" r="4" fill="#20363b"/>
+<text x="783" y="1028" font-size="21" fill="#20363b" font-weight="600" text-anchor="start">0,765 ± 0,135</text>
+<text x="1098" y="1028" font-size="25" fill="#20363b" font-weight="600" text-anchor="end">0,031</text>
+<text x="94" y="1097" font-size="25" fill="#74888c" font-weight="700" text-anchor="start">k-means</text>
+<rect x="255" y="1072" width="480" height="34" rx="5" fill="#edf1ee" />
+<rect x="255" y="1072" width="290.56871447004295" height="34" rx="5" fill="#74888c" />
+<path d="M500.2232279068231,1089 L590.9142010332628,1089" stroke="#20363b" stroke-width="2"/>
+<path d="M500.2232279068231,1081 L500.2232279068231,1097" stroke="#20363b" stroke-width="2"/>
+<path d="M590.9142010332628,1081 L590.9142010332628,1097" stroke="#20363b" stroke-width="2"/>
+<circle cx="545.568714470043" cy="1089" r="4" fill="#20363b"/>
+<text x="783" y="1096" font-size="21" fill="#20363b" font-weight="600" text-anchor="start">0,605 ± 0,094</text>
+<text x="1098" y="1096" font-size="25" fill="#20363b" font-weight="600" text-anchor="end">0,374</text>
+<text x="94" y="1182" font-size="19" fill="#5c6f72" font-weight="700" text-anchor="start">NMI</text>
+<text x="165" y="1182" font-size="21" fill="#20363b" font-weight="400" text-anchor="start">MU 0,797   ·   HALS 0,751   ·   k-means 0,683</text>
+<text x="94" y="1220" font-size="18" fill="#5c6f72" font-weight="400" text-anchor="start">Vrijeme: medijan, nakon zagrijavanja; jedna BLAS dretva.</text>
+<text x="70" y="1284" font-size="21" fill="#177b72" font-weight="700" text-anchor="start">03</text>
+<text x="122" y="1284" font-size="30" fill="#20363b" font-weight="700" text-anchor="start">Teme se mogu protumačiti</text>
+<text x="70" y="1318" font-size="21" fill="#5c6f72" font-weight="400" text-anchor="start">Najvažnije riječi odabranog HALS rezultata</text>
+<rect x="70" y="1343" width="200" height="126" rx="12" fill="#ffffff" />
+<rect x="88" y="1359" width="27" height="4" rx="2" fill="#177b72" />
+<text x="88" y="1392" font-size="20" fill="#177b72" font-weight="700" text-anchor="start">Politika</text>
+<text x="88" y="1423" font-size="18" fill="#20363b" font-weight="400" text-anchor="start">labour · elect</text>
+<text x="88" y="1450" font-size="18" fill="#20363b" font-weight="400" text-anchor="start">blair</text>
+<rect x="285" y="1343" width="200" height="126" rx="12" fill="#ffffff" />
+<rect x="303" y="1359" width="27" height="4" rx="2" fill="#cf6946" />
+<text x="303" y="1392" font-size="20" fill="#cf6946" font-weight="700" text-anchor="start">Zabava i film</text>
+<text x="303" y="1423" font-size="18" fill="#20363b" font-weight="400" text-anchor="start">film · award</text>
+<text x="303" y="1450" font-size="18" fill="#20363b" font-weight="400" text-anchor="start">oscar</text>
+<rect x="500" y="1343" width="200" height="126" rx="12" fill="#ffffff" />
+<rect x="518" y="1359" width="27" height="4" rx="2" fill="#6b84ab" />
+<text x="518" y="1392" font-size="20" fill="#6b84ab" font-weight="700" text-anchor="start">Sport</text>
+<text x="518" y="1423" font-size="18" fill="#20363b" font-weight="400" text-anchor="start">game · england</text>
+<text x="518" y="1450" font-size="18" fill="#20363b" font-weight="400" text-anchor="start">match</text>
+<rect x="715" y="1343" width="200" height="126" rx="12" fill="#ffffff" />
+<rect x="733" y="1359" width="27" height="4" rx="2" fill="#8a6d96" />
+<text x="733" y="1392" font-size="20" fill="#8a6d96" font-weight="700" text-anchor="start">Tehnologija</text>
+<text x="733" y="1423" font-size="18" fill="#20363b" font-weight="400" text-anchor="start">mobil · phone</text>
+<text x="733" y="1450" font-size="18" fill="#20363b" font-weight="400" text-anchor="start">digit</text>
+<rect x="930" y="1343" width="200" height="126" rx="12" fill="#ffffff" />
+<rect x="948" y="1359" width="27" height="4" rx="2" fill="#9a813a" />
+<text x="948" y="1392" font-size="20" fill="#9a813a" font-weight="700" text-anchor="start">Gospodarstvo</text>
+<text x="948" y="1423" font-size="18" fill="#20363b" font-weight="400" text-anchor="start">growth · bank</text>
+<text x="948" y="1450" font-size="18" fill="#20363b" font-weight="400" text-anchor="start">market</text>
+<text x="70" y="1503" font-size="18" fill="#5c6f72" font-weight="400" text-anchor="start">Teme: najmanji cilj među 10 HALS pokretanja, seed 6; termini su stemovi.</text>
+<rect x="70" y="1534" width="1060" height="137" rx="16" fill="#20363b" />
+<text x="96" y="1578" font-size="28" fill="#ffffff" font-weight="700" text-anchor="start">MU je ovdje stabilniji, HALS brže završava.</text>
+<text x="96" y="1616" font-size="22" fill="#dce9e4" font-weight="400" text-anchor="start">Manja pogreška rekonstrukcije ne jamči bolje grupiranje.</text>
+<text x="96" y="1647" font-size="22" fill="#dce9e4" font-weight="400" text-anchor="start">Broj tema i početni faktori utječu na rezultat.</text>
+<path d="M70,1703 L1130,1703" stroke="#d9e1dc" stroke-width="1"/>
+<text x="70" y="1732" font-size="16" fill="#5c6f72" font-weight="400" text-anchor="start">Podaci: BBC News · Greene i Cunningham (2006). Metode: Lee–Seung, Gillis.</text>
+<text x="70" y="1759" font-size="16" fill="#5c6f72" font-weight="400" text-anchor="start">Izvor brojki: results/bbc_summary.csv · Kriteriji zaustavljanja razlikuju se.</text>
+<text x="70" y="1785" font-size="16" fill="#5c6f72" font-weight="400" text-anchor="start">Broj pet tema je poznat unaprijed. Rezultati opisuju ovaj korpus, bez testa na novim člancima.</text>
+</g></svg>
