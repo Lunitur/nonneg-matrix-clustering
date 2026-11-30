@@ -4,9 +4,24 @@ U projektu uspoređujemo dvije metode za NMF: Lee–Seungova multiplikativna
 ažuriranja (MU) i HALS. Primjenjujemo ih na 2 225 BBC članaka i uspoređujemo
 dobivene grupe s pet izvornih kategorija. Kao usporedbu koristimo i k-means.
 
-Glavni dio rada nalazi se u [NMF-BBC.ipynb](NMF-BBC.ipynb). Bilježnica sadrži
-objašnjenje modela, izvode ažuriranja, sintetički primjer i rezultate na BBC-u.
-Spremljena je s izlazima pa se može čitati bez ponovnog računanja.
+## Seminarski projekt
+
+| Dio | Materijal |
+| --- | --- |
+| Seminarski rad | [Tehnički izvještaj u PDF-u](seminar/rad.pdf) · [izvor za uređivanje](seminar/rad.typ) |
+| Programsko rješenje | [Demonstracija na dva članka](scripts/demo.jl) · [bilježnica sa svim pokusima i izlazima](NMF-BBC.ipynb) |
+| Usmeno izlaganje | [Slajdovi u PDF-u](seminar/slajdovi.pdf) · [izvor za uređivanje](seminar/slajdovi.typ) · [raspored izlaganja i pitanja za probu](seminar/izlaganje.md) |
+
+## Kratka demonstracija
+
+Iz korijena repozitorija, s instaliranom Julijom, pokrenite
+
+```sh
+julia --project=. -e 'using Pkg; Pkg.instantiate()'
+julia --project=. scripts/demo.jl
+```
+
+Prvo pokretanje treba mrežu za pakete i podatke. Program izračuna pet tema metodom HALS, ispiše njihove najvažnije riječi i pokaže dvije najveće težine za članak o japanskoj recesiji i članak o prodaji Millennium Domea. Poziv `julia --project=. scripts/demo.jl 8` ponavlja isti pokus s drugom inicijalizacijom.
 
 ## Pokretanje
 
@@ -46,6 +61,13 @@ jupyter nbconvert --execute --to notebook --inplace --ExecutePreprocessor.timeou
 ```
 
 Infografika se obnavlja naredbom `python3 scripts/build_infographic.py`.
+
+Za ponovnu izradu PDF-ova potreban je Typst (provjereno s verzijom 0.15.1). Naredbe se izvode iz korijena repozitorija:
+
+```sh
+typst compile --root . seminar/rad.typ seminar/rad.pdf
+typst compile --root . seminar/slajdovi.typ seminar/slajdovi.pdf
+```
 
 ## Pokus
 
